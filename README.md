@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/teleprompter.png" width="520" alt="Teleprompter do InPromptu destacando a palavra que está sendo lida">
+  <img src="docs/images/teleprompter.gif" width="520" alt="Teleprompter do InPromptu acompanhando a voz: cada palavra é destacada enquanto é lida, o texto para nas pausas e reencontra a leitura quando uma frase é pulada">
   &nbsp;
   <img src="docs/images/celular.png" width="210" alt="Controle pelo celular">
 </p>

@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/teleprompter.png" width="520" alt="InPromptu highlighting the word being read">
+  <img src="docs/images/teleprompter-en.gif" width="520" alt="InPromptu following a voice: each word is highlighted as it is read, the text stops during pauses and finds the reader again after a skipped sentence">
   &nbsp;
   <img src="docs/images/celular.png" width="210" alt="Phone remote control">
 </p>
